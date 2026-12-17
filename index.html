@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" href="img/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="img/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="img/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="img/favicon/site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <script src="js/main.js" defer></script>
+
+
+  <title>Banco Uban</title>
+</head>
+
+<body class="body">
+  
+  <div class="wrapper-opi">
+    
+    <header class="header">
+      <nav class="nav-header">
+        <a href="index.html" class="nav-header-link">
+          <img src="img/logo.svg" alt="Logo de Banco Uban" height="40" width="134" class="nav-header-img">
+        </a>
+
+        <p class="nav-header-text">Tu banco de confianza</p>
+      </nav>
+    </header>
+
+    
+    <main class="main">
+      
+      <form action="#" class="main-form-opi">
+        
+        <section class="subheader">
+          <h1 class="subheader-title">Hola</h1>
+          <p class="subheader-text">Nos gustaría conocer su experiencia sobre el uso de nuestra banca digital. No le llevará más de 1 minuto.</p>
+        </section>
+
+        <section class="hero">
+          <div class="hero-container">
+            <h2 class="hero-title">En una escala de 0 a 10, nos recomendaría?</h2>
+            <p class="hero-text">Para evaluar deslice el control de abajo</p>            
+          </div>
+
+          <div class="range-container">
+            <output class="range-value" id="range-value" for="nps" aria-live="polite">5</output>
+
+            <div class="range">
+              <input class="range-input" type="range" id="nps" name="nps" min="0" max="10" step="1" value="5" aria-valuetext="5 de 10">
+
+              <div class="range-labels" aria-hidden="true">
+                <span class="range-label">Probablemente no</span>
+                <span class="range-label">Seguro que sí</span>
+              </div>
+            </div>
+          </div>
+
+          <img src="img/hero.png" class="item-hero-img" height="341" alt="Hero con imagen de celular y tarjeta">
+
+        </section>
+      
+        <section class="question">
+          <div class="question-container">
+            <h2 class="question-title">En general, ¿cómo le atendieron?</h2>
+
+            <div class="grid-question">
+
+              <div class="item-question">
+                <input class="choice-input" id="mal" required type="radio" name="atencion" value="mal">
+
+                <label class="choice-label" for="mal">
+                  <div class="choice-container-img">
+                    <img class="choice-img" src="img/imagen-1.png" alt="Imagen de mujer usando el celular" width="116" height="120" loading="lazy">
+                  </div>
+                  <span class="choice-text">Mal</span>
+                </label>
+              </div>
+  
+              <div class="item-question">
+                <input class="choice-input" id="regular" required type="radio" name="atencion" value="regular">
+
+                <label class="choice-label" for="regular">
+                  <div class="choice-container-img">
+                    <img class="choice-img" src="img/imagen-2.png" alt="Imagen de hombre hablando por telefono" width="116" height="120" loading="lazy">
+                  </div>
+                  <span class="choice-text">Regular</span>
+                </label>
+              </div>
+  
+              <div class="item-question">
+                <input class="choice-input" id="normal" required type="radio" name="atencion" value="normal">
+
+                <label class="choice-label" for="normal">
+                  <div class="choice-container-img">
+                    <img class="choice-img" src="img/imagen-3.png" alt="Imagen de mujer hablando por telefono" width="116" height="120" loading="lazy">
+                  </div>
+                  <span class="choice-text">Normal</span>
+                </label>
+              </div>
+  
+              <div class="item-question">
+                <input class="choice-input" id="excelente" required type="radio" name="atencion" value="excelente">
+
+                <label class="choice-label" for="excelente">
+                  <div class="choice-container-img">
+                    <img class="choice-img" src="img/imagen-4.png" alt="Imagen de mujer caminando" width="116" height="120" loading="lazy">
+                  </div>
+                  <span class="choice-text">Excelente</span>
+                </label>
+              </div>
+
+            </div>
+
+            <p class="error-msg">Por favor, elija una opción.</p>
+
+          </div>
+        </section>
+
+        <section class="question-text">
+          <h2 class="question-label-title">
+            <label for="comentario">Por favor, especifique</label>
+          </h2>
+          
+          <div class="textfield-wrapper">
+            <textarea class="textfield-input" id="comentario" name="comentario" rows="1" maxlength="500" placeholder="Escriba aquí su comentario"></textarea>
+
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17 7L7 17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#001F5E"/>
+              <path d="M17 17H7V7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#001F5E"/>
+            </svg>
+
+          </div>
+        
+        </section>
+
+        <section class="wrapper-button">
+          <button class="button" type="submit">Enviar</button>
+        </section>
+
+      </form>
+
+      <dialog class="modal" id="modal-gracias" aria-labelledby="modal-title">
+        <h2 class="modal-title" id="modal-title">¡Gracias!</h2>
+        <p class="modal-text">Su opinión nos ayuda a mejorar.</p>
+
+        <button class="button-close" id="btn-close" >Cerrar</button>
+      </dialog>
+
+    </main>
+  
+  </div>
+
+</body>
+
+
+</html>
